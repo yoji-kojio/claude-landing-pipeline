@@ -1,0 +1,16 @@
+{
+  "name": "landing-page-pipeline",
+  "version": "1.0.0",
+  "description": "Cria ou refatora uma landing page de ponta a ponta: estratégia, texto, direção de arte, construção, animação, revisão independente e testes no navegador.",
+  "author": { "name": "yojik" },
+  "license": "MIT",
+  "keywords": ["landing-page", "design", "web", "pipeline", "review"],
+  "dependencies": [
+    "emil",
+    "interfaces",
+    "elaya-landing-page-design",
+    "garden-web-design-engineer",
+    "mengto-web-design",
+    "mengto-ui"
+  ]
+}

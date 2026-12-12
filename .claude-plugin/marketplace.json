@@ -1,0 +1,158 @@
+{
+  "name": "landing-pipeline",
+  "owner": {
+    "name": "yojik"
+  },
+  "description": "Pipeline de landing pages (criar ou refatorar) que orquestra skills de design de Emil Kowalski, Jakub Krehel, Elaya, ConardLi e Meng To.",
+  "plugins": [
+    {
+      "name": "landing-page-pipeline",
+      "source": "./plugins/landing-page-pipeline",
+      "description": "Cria ou refatora uma landing page de ponta a ponta: estratégia, texto, direção de arte, construção, animação, revisão independente e testes no navegador.",
+      "category": "design"
+    },
+    {
+      "name": "emil",
+      "source": {
+        "source": "github",
+        "repo": "emilkowalski/skills",
+        "sha": "8191efe18fc813cc77854c0b7dc10960d18130fa"
+      },
+      "description": "Emil Kowalski: animação, gestos, acabamento e revisão de interfaces (MIT)."
+    },
+    {
+      "name": "interfaces",
+      "source": {
+        "source": "github",
+        "repo": "jakubkrehel/skills",
+        "sha": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4"
+      },
+      "description": "Jakub Krehel: revisão de acessibilidade, layout, tipografia, cores, UI, movimento e texto (MIT)."
+    },
+    {
+      "name": "elaya-landing-page-design",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/elayadesign/ai-design-skills.git",
+        "path": "skills/landing-page-design",
+        "sha": "456d9e0d3e2d84c748bb143c6ca3d90c45e16213"
+      },
+      "description": "Elaya: sistema de landing pages de alta conversão (MIT).",
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "garden-web-design-engineer",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ConardLi/garden-skills.git",
+        "path": "skills/web-design-engineer",
+        "sha": "9830193567905aa7102716c6b38c0702949c974d"
+      },
+      "description": "ConardLi: engenheiro de design web para páginas, protótipos e artefatos visuais (MIT).",
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "mengto-web-design",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/MengTo/Skills.git",
+        "path": "agent-skills/web-design",
+        "sha": "ff2e339f75fcfcf4f331e0d87a674feebdf66c3b"
+      },
+      "description": "Meng To: estilos visuais, efeitos e padrões de landing page usados pelo pipeline (MIT).",
+      "skills": [
+        "./agency-grid-layout-minimal",
+        "./align-diagonal-guides",
+        "./atmosphere-background",
+        "./background-grid-webgl",
+        "./beam-glow-states",
+        "./beautiful-shadows",
+        "./blue-cloudy-clean-modern",
+        "./blue-laser-clean-glass-layout",
+        "./book-serif-index",
+        "./bright-green-tech-system-webgl",
+        "./clean-minimal-beige-light-mode",
+        "./cobejs",
+        "./company-logos",
+        "./compose-a-woodland-landing-page",
+        "./container-lines",
+        "./corner-diagonals",
+        "./corner-lasers",
+        "./css-alpha-masking",
+        "./css-border-gradient",
+        "./dark-blue-contrasting-clean",
+        "./dark-glass-clean-layout",
+        "./design-neoclassical-pages",
+        "./dither-background",
+        "./dither-laser-dark-mode",
+        "./documentary-brutalist-agency",
+        "./editorial-portfolio-chapters",
+        "./editorial-service-booking",
+        "./editorial-tech",
+        "./framed-grid-layout",
+        "./framed-tech-dark-border-gradient",
+        "./funky-purple-container-tech",
+        "./glass-dark-mode-clock",
+        "./glass-dark-ui",
+        "./globe-gl",
+        "./globe-particles",
+        "./gradient-border-flashlight",
+        "./gsap",
+        "./gsap-scrolltrigger-storytelling",
+        "./high-contrast-skeuomorphic-clean",
+        "./horizontal-scroll-scenes",
+        "./html-demo",
+        "./image-first-grid-layout",
+        "./landing-page",
+        "./light-mode-paper-technical",
+        "./light-threejs-backgrounds",
+        "./liquid-metal-border",
+        "./marquee-loop",
+        "./masked-reveal",
+        "./mesh-gradient-dark-blue-clean",
+        "./neoclassical-ledger-ui",
+        "./nested-container-clean-agency",
+        "./nested-container-frames",
+        "./number-details",
+        "./operational-enterprise-ai",
+        "./orange-clean-paper-saas",
+        "./painted-product-showcase",
+        "./pricing-page",
+        "./product-proof-saas",
+        "./progressive-blur",
+        "./scroll-progress-timeline",
+        "./scroll-scrubbed-visual-sequence",
+        "./scroll-scrubbed-word-reveal",
+        "./skeuomorphic-ui",
+        "./solar-duotone-bold",
+        "./split-layout-technical",
+        "./staggered-word-reveal",
+        "./sylva-field-guide-layout",
+        "./tailwindcss",
+        "./tech-green-dark-mode-modern",
+        "./technical-wireframe-info-layout",
+        "./vantajs",
+        "./webgl-3d-object",
+        "./webgl-laser"
+      ]
+    },
+    {
+      "name": "mengto-ui",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/MengTo/Skills.git",
+        "path": "agent-skills/ui",
+        "sha": "ff2e339f75fcfcf4f331e0d87a674feebdf66c3b"
+      },
+      "description": "Meng To: filtro e auditoria contra visual genérico de IA (MIT).",
+      "skills": [
+        "./audit-ai-design-slop",
+        "./no-ai-design-slop"
+      ]
+    }
+  ]
+}
