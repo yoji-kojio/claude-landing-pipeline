@@ -52,6 +52,19 @@ Use para escolher candidatas na Fase 3 sem abrir as 126 skills. Depois de escolh
 
 `company-logos`, `solar-duotone-bold`, `number-details`, `beautiful-shadows` (quando usado só como elevação discreta)
 
+## Modo imersivo
+
+No modo imersivo, a regra de "1 estilo + 2 efeitos" não vale. Use um estilo base (ou nenhum, se a direção vier inteira da `build-awwwards-quality-sites`) e um único sistema de movimento:
+
+**Sistemas e direção**
+`build-awwwards-quality-sites` (direção de arte e barra de qualidade), `scroll-world-storytelling` (escolha entre DOM, Three.js e vídeo), `cinematic-gsap-lenis-motion-system` (sistema de movimento DOM), `cinematic-scroll-storytelling` (estrutura narrativa), `build-threejs-scroll-worlds` (mundo 3D percorrido pelo scroll), `threejs` (cena 3D isolada), `webgl-landing-steering` (WebGL em página de conversão), `animation-systems` (princípios e padrões de movimento de produto)
+
+**Efeitos que combinam com o sistema** (entram no registro de movimento, sem limite fixo, cada um com sua função na história)
+`gsap-scrolltrigger-storytelling`, `horizontal-scroll-scenes`, `scroll-scrubbed-visual-sequence`, `scroll-scrubbed-word-reveal`, `masked-reveal`, `staggered-word-reveal`, `scroll-progress-timeline`, `light-threejs-backgrounds`, `webgl-3d-object`, `globe-particles`, `atmosphere-background`
+
+**Estilos base que costumam funcionar bem**
+`documentary-brutalist-agency`, `editorial-portfolio-chapters`, `editorial-tech`, `image-first-grid-layout`, `mesh-gradient-dark-blue-clean`, `technical-wireframe-info-layout`
+
 ## Cuidados
 
 - Efeitos WebGL, 3D e de fundo animado custam desempenho e bateria. Use só quando reforçarem a tese visual, sempre com fallback estático e pausa fora da tela.

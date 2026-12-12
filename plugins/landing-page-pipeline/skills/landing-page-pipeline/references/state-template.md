@@ -6,6 +6,7 @@ Copie para o projeto na Fase 0 e atualize ao fim de cada fase. Ao retomar uma se
 # Landing page pipeline: <nome do produto>
 
 - Modo: criar | refatorar (escopo: polimento | novo visual | reconstrução)
+- Experiência: padrão | imersiva (renderizador: DOM | Three.js | vídeo)
 - Fase atual: 0
 - Projeto: <caminho>
 - Stack: <stack>
@@ -29,6 +30,19 @@ Copie para o projeto na Fase 0 e atualize ao fim de cada fase. Ao retomar uma se
 - Tese visual:
 - Data da aprovação e ajustes pedidos:
 
+## Registro de movimento (só modo imersivo)
+- Motor de scroll suave:
+- Tokens de movimento (durações, curvas, escalonamento):
+
+| Efeito | Capítulo | Função na história | Fallback com movimento reduzido | Implementado |
+|---|---|---|---|---|
+| | | | | |
+
+## Desempenho medido (só modo imersivo)
+| Capítulo | Quadro no celular (CPU 4x) | Quadro no desktop |
+|---|---|---|
+| | | |
+
 ## Inventário preservado (só refatorar)
 - [ ] URLs e âncoras
 - [ ] Meta tags e SEO
@@ -38,9 +52,9 @@ Copie para o projeto na Fase 0 e atualize ao fim de cada fase. Ao retomar uma se
 - [ ] Ativos de marca
 
 ## Revisões
-| Rodada | interface | slop | animation | accessibility | conversion |
-|---|---|---|---|---|---|
-| 1 | | | | | |
+| Rodada | interface | slop | animation | accessibility | conversion | performance (imersivo) |
+|---|---|---|---|---|---|---|
+| 1 | | | | | | |
 
 ## Testes de estresse
 | Teste | Achados | Corrigidos |

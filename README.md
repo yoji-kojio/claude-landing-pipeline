@@ -31,6 +31,7 @@ Também funciona pedindo em linguagem natural: "cria uma landing page para..." o
 
 - **Criar:** quando você descreve um produto.
 - **Refatorar:** quando você aponta para uma página existente, ou roda dentro do projeto dela.
+- **Imersivo:** combina com os dois anteriores e só é ativado quando você pede, por exemplo: "/landing-page-pipeline:landing-page-pipeline site imersivo estilo Awwwards para um estúdio de arquitetura".
 
 ## Como funciona
 
@@ -48,6 +49,18 @@ Também funciona pedindo em linguagem natural: "cria uma landing page para..." o
 
 Na refatoração, ele também tira capturas da versão atual, lista o que precisa ser preservado (URLs, SEO, formulários, analytics, integrações), propõe um escopo (polimento, novo visual ou reconstrução) e mostra o antes e depois no fim.
 
+### Modo imersivo
+
+Para sites cinematográficos guiados por movimento: narrativa por capítulos no scroll, transições autorais e, quando a ideia pede, um mundo 3D percorrido pela câmera. O que muda em relação ao modo padrão:
+
+- **Direção de arte** conduzida pela `build-awwwards-quality-sites`, com um mapa da história e um registro de movimento: cada efeito precisa servir a um capítulo, e o que não estiver no registro não entra.
+- **Renderizador** escolhido pela `scroll-world-storytelling`: DOM e tipografia (padrão), mundo Three.js ou vídeo controlado pelo scroll (só com vídeo fornecido por você).
+- **Na aprovação**, além das capturas, você recebe um vídeo curto da animação de entrada da direção recomendada.
+- **Sistema de movimento** com GSAP e um único motor de scroll suave (`cinematic-gsap-lenis-motion-system`), sobre uma página que já funciona completa sem animação.
+- **Orçamento de desempenho** medido (tempo por quadro no celular com CPU desacelerada, carregamento, peso) e um **sexto revisor** só para desempenho e fallbacks (sem JavaScript, sem WebGL, movimento reduzido).
+
+O teto de qualidade depende muito dos ativos: fotografia, vídeo e modelos 3D próprios fazem mais diferença aqui do que em qualquer outro modo. Sem eles, o pipeline aposta em tipografia, composição e cenas procedurais, e lista no relatório o que elevaria o resultado.
+
 O andamento fica salvo em `.landing-pipeline/` dentro do projeto, para a sessão poder ser retomada.
 
 O pipeline nunca inventa depoimentos, números ou logos de clientes; o que faltar fica marcado como `[PROVA: ...]` no relatório. Também não faz commit, push nem deploy sem você pedir.
@@ -62,7 +75,7 @@ Este plugin orquestra skills de outros autores. Elas **não são copiadas** para
 | `interfaces` | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | Jakub Krehel |
 | `elaya-landing-page-design` | [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) (`landing-page-design`) | Elaya |
 | `garden-web-design-engineer` | [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) (`web-design-engineer`) | ConardLi |
-| `mengto-web-design`, `mengto-ui` | [MengTo/Skills](https://github.com/MengTo/Skills) (75 skills de estilo, efeito e auditoria) | Meng To |
+| `mengto-web-design`, `mengto-ui` | [MengTo/Skills](https://github.com/MengTo/Skills) (83 skills de estilo, efeito, auditoria e modo imersivo) | Meng To |
 
 ## Manutenção
 

@@ -1,10 +1,22 @@
 {
   "name": "landing-page-pipeline",
-  "version": "1.0.0",
-  "description": "Cria ou refatora uma landing page de ponta a ponta: estratégia, texto, direção de arte, construção, animação, revisão independente e testes no navegador.",
-  "author": { "name": "yojik" },
+  "version": "1.1.0",
+  "description": "Cria ou refatora uma landing page de ponta a ponta: estratégia, texto, direção de arte, construção, animação, revisão independente e testes no navegador. Inclui um modo imersivo para sites cinematográficos com scroll e 3D.",
+  "author": {
+    "name": "yojik"
+  },
   "license": "MIT",
-  "keywords": ["landing-page", "design", "web", "pipeline", "review"],
+  "keywords": [
+    "design",
+    "gsap",
+    "immersive",
+    "landing-page",
+    "pipeline",
+    "review",
+    "scroll",
+    "threejs",
+    "web"
+  ],
   "dependencies": [
     "emil",
     "interfaces",

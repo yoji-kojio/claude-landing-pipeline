@@ -8,7 +8,7 @@
     {
       "name": "landing-page-pipeline",
       "source": "./plugins/landing-page-pipeline",
-      "description": "Cria ou refatora uma landing page de ponta a ponta: estratégia, texto, direção de arte, construção, animação, revisão independente e testes no navegador.",
+      "description": "Cria ou refatora uma landing page de ponta a ponta: estratégia, texto, direção de arte, construção, animação, revisão independente e testes no navegador. Inclui um modo imersivo para sites cinematográficos com scroll e 3D.",
       "category": "design"
     },
     {
@@ -63,10 +63,11 @@
         "path": "agent-skills/web-design",
         "sha": "ff2e339f75fcfcf4f331e0d87a674feebdf66c3b"
       },
-      "description": "Meng To: estilos visuais, efeitos e padrões de landing page usados pelo pipeline (MIT).",
+      "description": "Meng To: estilos visuais, efeitos, padrões de landing page e sistemas do modo imersivo usados pelo pipeline (MIT).",
       "skills": [
         "./agency-grid-layout-minimal",
         "./align-diagonal-guides",
+        "./animation-systems",
         "./atmosphere-background",
         "./background-grid-webgl",
         "./beam-glow-states",
@@ -75,6 +76,10 @@
         "./blue-laser-clean-glass-layout",
         "./book-serif-index",
         "./bright-green-tech-system-webgl",
+        "./build-awwwards-quality-sites",
+        "./build-threejs-scroll-worlds",
+        "./cinematic-gsap-lenis-motion-system",
+        "./cinematic-scroll-storytelling",
         "./clean-minimal-beige-light-mode",
         "./cobejs",
         "./company-logos",
@@ -127,6 +132,7 @@
         "./scroll-progress-timeline",
         "./scroll-scrubbed-visual-sequence",
         "./scroll-scrubbed-word-reveal",
+        "./scroll-world-storytelling",
         "./skeuomorphic-ui",
         "./solar-duotone-bold",
         "./split-layout-technical",
@@ -135,8 +141,10 @@
         "./tailwindcss",
         "./tech-green-dark-mode-modern",
         "./technical-wireframe-info-layout",
+        "./threejs",
         "./vantajs",
         "./webgl-3d-object",
+        "./webgl-landing-steering",
         "./webgl-laser"
       ]
     },
